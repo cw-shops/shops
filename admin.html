@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>행복가게 관리자 화면</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="행복가게 관리자 화면 (사장님 전용)">
+<meta property="og:description" content="신상 사진 올리기 · 홍보 이미지 만들기 · 가게 정보 바꾸기">
+<meta property="og:image" content="https://cw-shops.github.io/shops/admin.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://cw-shops.github.io/shops/admin.html">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F6F0E7;font-family:'Apple SD Gothic Neo','Noto Sans KR',sans-serif;color:#2b2420;text-align:center}
+h1{font-size:28px;margin:0 0 10px}
+p{color:#7a6d63;margin:0 0 22px}
+a{display:inline-block;background:#7A4E2D;color:#fff;font-weight:900;font-size:20px;padding:16px 28px;border-radius:30px;text-decoration:none}
+</style>
+</head>
+<body>
+<div>
+<h1>행복가게 관리자 화면</h1>
+<p>관리자 화면으로 이동하고 있어요…</p>
+<a href="https://script.google.com/macros/s/AKfycbyQKHj8pkoc80hZt7zq1BU7_IQc5ZQkBcqTooF7lnsG2geSjaD4klZUql6UfXkJAHjL/exec?admin=1">관리자 화면 열기</a>
+</div>
+<script>
+var U="https://script.google.com/macros/s/AKfycbyQKHj8pkoc80hZt7zq1BU7_IQc5ZQkBcqTooF7lnsG2geSjaD4klZUql6UfXkJAHjL/exec?admin=1";
+var ua=navigator.userAgent||"";
+if(/KAKAOTALK/i.test(ua)){
+  // 카톡 안 브라우저면 크롬(기본 브라우저)으로 열기 — 카톡 보내기 버튼이 되도록
+  document.querySelector("p").textContent="크롬으로 여는 중이에요…";
+  location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(U);
+}else{
+  location.replace(U);
+}
+</script>
+</body>
+</html>
